@@ -2,7 +2,8 @@
 # package versions
 
 #NEWLIB_VER="4.6.0.20260123"
-NEWLIB_VER="newlib%git@git://sourceware.org/git/newlib-cygwin.git@5f515cf3d6e338e062ba25e93abccd5b6eb1d596" #4.6.0; cygwin 3.7.0-dev; 2026-03-30
+NEWLIB_VER="newlib%git@git://sourceware.org/git/newlib-cygwin.git@2158d1470cedcc8f5cc8888c25b392fedb8ff0db" #master; 2026-11-12
 NEWLIB_DNADR="${NEWLIB_VER}"
 
+# download addresses
 NEWLIB_DNADR="${NEWLIB_DNADR:=newlib%ftp://sourceware.org/pub/newlib/newlib-${NEWLIB_VER}.tar.gz}"

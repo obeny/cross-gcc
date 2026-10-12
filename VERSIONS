@@ -3,10 +3,10 @@
 #
 # toolchain main component versions
 # =================================
-BINUTILS_VER="2.46.0"
+BINUTILS_VER="2.47"
 
-#GCC_VER="15.2.0"
-GCC_VER="gcc-15%git@https://github.com/gcc-mirror/gcc.git@cabffeef7f72114641e78a8e8ec6cb14526577f5" #releases/gcc-15 2026-04-01 15.2.x
+#GCC_VER="16.2.1+"
+GCC_VER="gcc-16%git@https://github.com/gcc-mirror/gcc.git@8421bc54111b98956cbcef4d970ed89387d806c2" #releases/gcc-16 2026-11-12 16.2.x
 GCC_DNADR="${GCC_VER}"
 
 # toolchain package urls
@@ -20,17 +20,17 @@ ZLIB_NG_VER="2.3.3"
 ZSTD_VER="1.5.7"
 GMP_VER="6.3.0"
 MPFR_VER="4.2.2"
-MPC_VER="1.4.0"
-ISL_VER="0.27"
-EXPAT_VER="2.7.5"
-ELFUTILS_VER="0.194"
+MPC_VER="1.4.1"
+ISL_VER="0.28"
+EXPAT_VER="2.10.0"
+ELFUTILS_VER="0.197"
 
 # prerequisite package urls
 ZLIB_NG_DNADR="zlib-ng%https://github.com/zlib-ng/zlib-ng/archive/refs/tags/${ZLIB_NG_VER}.tar.gz"
 ZSTD_DNADR="zstd%https://github.com/facebook/zstd/releases/download/v${ZSTD_VER}/zstd-${ZSTD_VER}.tar.gz"
 GMP_DNADR="gmp%https://gmplib.org/download/gmp/gmp-${GMP_VER}.tar.xz"
 MPFR_DNADR="mpfr%https://www.mpfr.org/mpfr-current/mpfr-${MPFR_VER}.tar.xz"
-MPC_DNADR="mpc%https://ftpmirror.gnu.org/mpc/mpc-${MPC_VER}.tar.xz"
+MPC_DNADR="mpc%https://ftp.gnu.org/gnu/mpc/mpc-${MPC_VER}.tar.xz"
 ISL_DNADR="isl%https://libisl.sourceforge.io/isl-${ISL_VER}.tar.xz"
 EXPAT_DNADR="expat%https://github.com/libexpat/libexpat/releases/download/R_${EXPAT_VER//./_}/expat-${EXPAT_VER}.tar.xz"
 ELFUTILS_DNADR="elfutils%https://sourceware.org/elfutils/ftp/${ELFUTILS_VER}/elfutils-${ELFUTILS_VER}.tar.bz2"
