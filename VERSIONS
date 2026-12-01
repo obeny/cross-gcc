@@ -10,7 +10,7 @@ GCC_VER="gcc-16%git@https://github.com/gcc-mirror/gcc.git@8421bc54111b98956cbcef
 GCC_DNADR="${GCC_VER}"
 
 # toolchain package urls
-BINUTILS_DNADR="${BINUTILS_DNADR:=binutils%https://ftpmirror.gnu.org/binutils/binutils-${BINUTILS_VER}.tar.xz}"
+BINUTILS_DNADR="${BINUTILS_DNADR:=binutils%https://sourceware.org/pub/binutils/releases//binutils-${BINUTILS_VER}.tar.xz}"
 GCC_DNADR="${GCC_DNADR:=gcc%https://ftpmirror.gnu.org/gcc/gcc-${GCC_VER}/gcc-${GCC_VER}.tar.xz}"
 
 #
